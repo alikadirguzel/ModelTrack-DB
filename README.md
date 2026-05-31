@@ -1,7 +1,6 @@
 # Yapay Zeka Eğitim Verisi ve Model Yönetim Sistemi
 
-**Öğrenci:** Ali Kadir GÜZEL — 23640310012  
-**Ders:** BSM303 Veritabanı Yönetim Sistemleri — Final Ek Ödevi
+
 
 ## Mimari (N-Katmanlı)
 
@@ -12,7 +11,6 @@
 | Veri Erişim (DAL) | `AIModelManagement.DAL` | **Yalnızca stored procedure** çağrıları |
 | Varlıklar | `AIModelManagement.Entities` | POCO modeller |
 
-**Kural:** Hiçbir katmanda doğrudan `SELECT` / `INSERT` / `UPDATE` / `DELETE` SQL metni yoktur.
 
 ## Kurulum
 
@@ -41,7 +39,7 @@ Visual Studio ile `AIModelManagement.sln` dosyasını açın, başlangıç proje
 veya:
 
 ```powershell
-cd "c:\Users\Ali Kadir Güzel\OneDrive\Masaüstü\VeriTabanı_FinalÖdevi"
+cd ""
 dotnet build
 dotnet run --project AIModelManagement.UI
 ```
